@@ -18,12 +18,14 @@ resource "github_branch_protection" "main" {
 }
 resource "github_repository_webhook" "events" {
   repository = github_repository.lab.name
-  active     = true
-  events     = ["issues"]
+  active     = false
+  events     = ["issues", "pull_request"]
   configuration {
     url          = var.webhook_url
     content_type = "json"
     insecure_ssl = false
   }
 }
+
+
 
