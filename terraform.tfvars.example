@@ -1,0 +1,3 @@
+github_owner = "al7xey"
+collaborator_login = "REPLACE_WITH_CONSENTING_REVIEWER"
+webhook_url = "https://example.com/webhook"
